@@ -2,7 +2,7 @@ function Navbar(){
     return(
     <div className="bg-white w-[100%] h-[100px] border flex justify-center items-center">
     <div className="flex justify-center items-center justify-around lg:flex justify-around w-[100%]">
-        <img  className="w-[100px] md:w-[140px]"src="image/logo.webp"></img>
+        <img  className="w-[100px] md:w-[140px]" src={`${import.meta.env.BASE_URL}image/logo.webp`} />
         
         <div className=" w-[60%] justify-between lg:flex">
         <div className="hidden lg:block">
@@ -16,7 +16,7 @@ function Navbar(){
             </ul>
         </div>
         <div className="flex gap-2 justify-center items-center   ">
-            <div className="border-2 w-[150px]md:w-[200px] rounded-[20px]   h-[40px] flex items-center px-2 relative">
+            <div className="border-2 w-[150px] md:w-[200px] rounded-[20px]   h-[40px] flex items-center px-2 relative">
             <input type="text" placeholder="Search" className=" outline-none w-[100px] md:w-[150px]"></input>
             <i className="fa-solid fa-magnifying-glass text-[20px] text-gray-500 absolute right-3"></i>
             </div>

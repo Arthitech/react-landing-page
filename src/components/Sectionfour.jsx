@@ -1,4 +1,4 @@
-
+const base = import.meta.env.BASE_URL
 function Sectionfour() {
     return (
         <div className="w-full mt-[30px] mb-[30px] ">
@@ -9,7 +9,7 @@ function Sectionfour() {
 
                     <div className="flex flex-row items-center gap-4  p-3 mb-2">
                         <div className="w-[100px]">
-                            <img className="w-full" src="image/1.webp" />
+                            <img className="w-full" src={base + "image/1.webp"} />
                         </div>
                         <div className="flex flex-col gap-2">
                             <p>Make thing Happens T-Shirt</p>
@@ -26,7 +26,7 @@ function Sectionfour() {
 
                     <div className="flex flex-row items-center gap-4  p-3 mb-2">
                         <div className="w-[100px]">
-                            <img className="w-full" src="image/5.webp" />
+                            <img className="w-full" src={base + "image/2.webp"} />
                         </div>
                         <div className="flex flex-col gap-2">
                             <p>Make thing Happens T-Shirt</p>
@@ -43,7 +43,7 @@ function Sectionfour() {
 
                     <div className="flex flex-row items-center gap-4  p-3 mb-2">
                         <div className="w-[100px]">
-                            <img className="w-full" src="image/6.webp" />
+                            <img className="w-full" src={base + "image/4.webp"} />
                         </div>
                         <div className="flex flex-col gap-2">
                             <p>Make thing Happens T-Shirt</p>
@@ -65,7 +65,7 @@ function Sectionfour() {
 
                     <div className="flex flex-row items-center gap-4  p-3 mb-2">
                         <div className="w-[100px]">
-                            <img className="w-full" src="image/1.webp" />
+                            <img className="w-full" src={base + "image/5.webp"} />
                         </div>
                         <div className="flex flex-col gap-2">
                             <p>Make thing Happens T-Shirt</p>
@@ -82,7 +82,7 @@ function Sectionfour() {
 
                     <div className="flex flex-row items-center gap-4  p-3 mb-2">
                         <div className="w-[100px]">
-                            <img className="w-full" src="image/5.webp" />
+                            <img className="w-full" src={base + "image/6.webp"} />
                         </div>
                         <div className="flex flex-col gap-2">
                             <p>Make thing Happens T-Shirt</p>
@@ -99,7 +99,7 @@ function Sectionfour() {
 
                     <div className="flex flex-row items-center gap-4  p-3 mb-2">
                         <div className="w-[100px]">
-                            <img className="w-full" src="image/6.webp" />
+                            <img className="w-full" src={base + "image/2.webp"} />
                         </div>
                         <div className="flex flex-col gap-2">
                             <p>Make thing Happens T-Shirt</p>
@@ -121,7 +121,7 @@ function Sectionfour() {
 
                     <div className="flex flex-row items-center gap-4 p-3 mb-2">
                         <div className="w-[100px]">
-                            <img className="w-full" src="image/1.webp" />
+                            <img className="w-full" src={base + "image/4.webp"} />
                         </div>
                         <div className="flex flex-col gap-2">
                             <p>Make thing Happens T-Shirt</p>
@@ -138,7 +138,7 @@ function Sectionfour() {
 
                     <div className="flex flex-row items-center gap-4 p-3 mb-2">
                         <div className="w-[100px]">
-                            <img className="w-full" src="image/5.webp" />
+                            <img className="w-full" src={base + "image/6.webp"} />
                         </div>
                         <div className="flex flex-col gap-2">
                             <p>Make thing Happens T-Shirt</p>
@@ -155,7 +155,7 @@ function Sectionfour() {
 
                     <div className="flex flex-row items-center gap-4 p-3 mb-2">
                         <div className="w-[100px]">
-                            <img className="w-full" src="image/6.webp" />
+                            <img className="w-full" src={base + "image/5.webp"} />
                         </div>
                         <div className="flex flex-col gap-2">
                             <p>Make thing Happens T-Shirt</p>
