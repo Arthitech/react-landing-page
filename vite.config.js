@@ -5,4 +5,4 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   plugins: [react()],
   base: '/react-landing-page/',
-})git add .
+})
